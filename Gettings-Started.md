@@ -1,1 +1,1 @@
-Welcome to the Tango wiki!
+This page will help you get started with High Ground Vision. You'll be up and running in a jiffy!
